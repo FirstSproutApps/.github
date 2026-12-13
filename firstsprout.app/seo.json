@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "pages": {
+    "/apps/pendulum/tools/shift-calculator/": {
+      "baseTitle": "Work hours calculator with breaks — FirstSprout",
+      "webApplication": true
+    }
+  }
+}
