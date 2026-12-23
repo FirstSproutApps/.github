@@ -5,6 +5,10 @@
       "baseTitle": "Work hours calculator with breaks — FirstSprout",
       "webApplication": true,
       "description": "Calculate work hours and subtract unpaid breaks, even on overnight shifts. Try 10 pm to 6 am with a 45-minute break to see 7 hours 15 minutes, or 7.25 hours."
+    },
+    "/apps/repack/": {
+      "baseTitle": "Offline packing list app for Android | Repack",
+      "title": "Repack – Free Offline Packing List App for Android"
     }
   }
 }
